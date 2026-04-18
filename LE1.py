@@ -1,3 +1,5 @@
+# This was just put here for me as reference for the mid-term exam.
+# This is not meant to be reviewed in part of my mid-exam, but is just used here for reference.
 while True:
     items = [
         [1, "Phone Stand", 30],
