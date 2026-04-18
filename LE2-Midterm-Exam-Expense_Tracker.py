@@ -88,8 +88,8 @@ while True:
     print(f"Budget Status:         {budget_status}")
     print("=" * 70)
     
-    continue_choice = input("\nDo you want to enter another record? (yes/no): ").lower()
-    if continue_choice != "yes" and continue_choice != "y":
+    continue_choice = input("\nDo you want to enter another record? (y/n): ").lower()
+    if not continue_choice == "y":
         break
 
             
